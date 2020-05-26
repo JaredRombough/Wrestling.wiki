@@ -1,7 +1,10 @@
 Show rating calculation:
 
-for each segment
 
-total rating += (segment rating * segment length)
+`for each segment`
 
-total rating / total show length = overall show rating
+`total rating += (segment rating * segment length)`
+
+`total rating / total show length = overall show rating`
+
+
