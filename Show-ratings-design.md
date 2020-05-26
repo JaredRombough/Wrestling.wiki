@@ -6,5 +6,3 @@ Show rating calculation:
 `total rating += (segment rating * segment length)`
 
 `total rating / total show length = overall show rating`
-
-
