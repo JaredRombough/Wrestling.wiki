@@ -10,7 +10,7 @@ Show rating calculation:
 
 Determine whether the overall show rating beats the target show rating. Three potential results: below rating, equal to rating, above rating.
 
-Target show rating = ((promotion level - 1) * 20) + (promotion popularity / 20)
+`Target show rating = ((promotion level - 1) * 20) + (promotion popularity / 20)`
 
 
 
