@@ -32,5 +32,7 @@ Run a check on the last 3 months. If money has been lost for 3 consecutive month
 Include a statement from the owner.
 
 `{owner name} is happy that {popularity/bank account} has increased this month.`
+
 `{owner name} is concerned that {popularity/bank account} declined this month.`
+
 `{owner name} is concerned that {popularity/bank account} has declined for the last two months. If this trend continues, they have threatened to terminate your contract.`
