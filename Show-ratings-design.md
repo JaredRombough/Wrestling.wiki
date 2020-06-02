@@ -6,3 +6,9 @@ Show rating calculation:
 `total rating += (segment rating * segment length)`
 
 `total rating / total show length = overall show rating`
+
+
+
+Event summary screen:
+
+display overall show rating with attendance, gate, costs
