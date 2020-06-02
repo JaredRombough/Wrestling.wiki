@@ -12,3 +12,8 @@ Show rating calculation:
 Event summary screen:
 
 display overall show rating with attendance, gate, costs
+
+
+Event summary (calendar):
+
+display overall show rating with attendance, gate, costs
